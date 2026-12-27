@@ -2,6 +2,11 @@
 
 Native Android application (**Kotlin + Jetpack Compose + Material 3**) connected directly to **https://anvaya.pg.mlritm.ac.in** — zero mock data, zero external servers, zero hardcoded credentials, HTTPS-only.
 
+## Download APK
+- **[Download MLRITM-Anvaya.apk (v1.0.0, 18 MB)](https://github.com/Satwik-2006/mlritm-anvaya-android/raw/main/releases/MLRITM-Anvaya.apk)**
+- **Compatibility:** Android 7.0+ (`minSdk 24`, `targetSdk 35`, universal ABIs: `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`)
+- **SHA-256:** `3d25adb785fd998e3275d6c138aa05ef69a96a3e875b3c15601c600d3189687b`
+
 ## Verified Live Portal Endpoints
 
 | Screen / Feature | Live Endpoint | Auth | Notes |
