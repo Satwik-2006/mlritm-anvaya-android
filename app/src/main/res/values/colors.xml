@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mlr_primary">#0757B8</color>
+    <color name="mlr_primary_dark">#063B82</color>
+    <color name="mlr_primary_deep">#062E6F</color>
+    <color name="mlr_sky">#EAF4FF</color>
+    <color name="mlr_red">#DC3545</color>
+    <color name="mlr_green">#0F9D68</color>
+    <color name="mlr_gold">#F5B301</color>
+    <color name="mlr_dark">#10233F</color>
+    <color name="ic_launcher_background">#FFFFFF</color>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MLRITM Anvaya</string>
+    <string name="institution_name">Marri Laxman Reddy Institute of Technology and Management</string>
+    <string name="institution_short">MLRITM</string>
+    <string name="eapcet_code">EAPCET Code: MLRS</string>
+    <string name="campus_address">Dundigal, Hyderabad, Telangana - 500043</string>
+    <string name="campus_email">info@mlritm.ac.in</string>
+</resources>
